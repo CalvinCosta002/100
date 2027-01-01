@@ -1,0 +1,8 @@
+{
+  "name": "Earth2: Gary & Bat",
+  "description": "A 2D story-driven platformer set in 2235 where stranded tech nerd Gary and his acid-spitting purple bat traverse a polluted Earth to reach Earth2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

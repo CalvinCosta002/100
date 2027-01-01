@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#141923" />
+      <stop offset="68%" stop-color="#2a1621" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="batGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#6b21a8" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)" />
+  <circle cx="372" cy="136" r="56" fill="#fb923c" opacity="0.28" />
+  <circle cx="372" cy="136" r="34" fill="#fbbf24" opacity="0.85" />
+
+  <!-- Glowing red acid water band -->
+  <path d="M0 392 Q128 370 256 392 T512 392 L512 512 L0 512 Z" fill="#dc2626" opacity="0.88" />
+  <path d="M0 392 Q128 370 256 392 T512 392" fill="none" stroke="#fca5a5" stroke-width="8" />
+
+  <!-- Purple Bat Emblem -->
+  <path
+    d="M256 266 C236 226 196 196 132 192 C146 222 152 246 144 274 C174 266 196 276 212 296 C228 282 242 282 256 296 C270 282 284 282 300 296 C316 276 338 266 368 274 C360 246 366 222 380 192 C316 196 276 226 256 266 Z"
+    fill="url(#batGrad)"
+    stroke="#e9d5ff"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+  <!-- Bat Head & Ears -->
+  <path d="M226 232 L236 184 L250 214 L262 214 L276 184 L286 232 Z" fill="#9333ea" stroke="#e9d5ff" stroke-width="5" stroke-linejoin="round" />
+  <circle cx="244" cy="242" r="7" fill="#fef08a" />
+  <circle cx="268" cy="242" r="7" fill="#fef08a" />
+  <!-- Green acid drop -->
+  <path d="M256 306 C268 322 272 336 256 346 C240 336 244 322 256 306 Z" fill="#84cc16" stroke="#ecfccb" stroke-width="4" />
+
+  <!-- Gary's Spanner Accent -->
+  <path
+    d="M116 344 L196 264 M104 356 A28 28 0 1 1 134 326 L124 338 L138 352 L150 342 A28 28 0 0 1 104 356 Z"
+    fill="none"
+    stroke="url(#accentGrad)"
+    stroke-width="18"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
